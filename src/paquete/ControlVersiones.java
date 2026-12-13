@@ -1,8 +1,13 @@
 package paquete;
 
+import java.util.Scanner;
+
 public class ControlVersiones {
 	public static void main(String[] args) {
-		System.out.println("Inicio del proyecto");
-		System.out.println("Trabajando con Git");
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Introduce un valor numerico: ");
+		int valor = sc.nextInt();
+		
+		System.out.println("El valor introducido es: "+valor);
 	}
 }
